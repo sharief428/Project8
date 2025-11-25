@@ -1,0 +1,6 @@
+Sales Dashboard Insights
+
+1.  West region recorded the highest total sales.
+2.  Technology category contributed the most to overall revenue.
+3.  Monthly sales increased in the second half of the year.
+4.  Office Supplies showed strong profit margins.
